@@ -1,7 +1,7 @@
 # Autor
 
-4TP Oskar Ciebielski
-E-mail: oskar.ciebielski@zsegw.pl
-Phone: 789-456-123
-School: ZSE, room 201, 2-floor
-Link RtD: [wstaw_URL_do_dokumentacji_RtD]
+4TP Oskar Ciebielski  
+E-mail: oskar.ciebielski@zsegw.pl  
+Phone: 789-456-123  
+School: ZSE, room 201, 2-floor  
+Link RtD: [wstaw_URL_do_dokumentacji_RtD]  
