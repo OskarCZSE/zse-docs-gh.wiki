@@ -10,5 +10,5 @@ To narzędzie jest dostarczane wraz z JDK przez firmę Oracle
 javadoc [packages|source-files] [options][@files]
 javadoc MojaKlasa.java
 javadoc *.java
-
 ## Wynik
+
